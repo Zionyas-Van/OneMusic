@@ -11,7 +11,7 @@
     <eat-comment />
 
     <!-- If your language uses a latin script: use "Gramophone", please do not translate. If your language uses a different script: translate "Gramophone" into your language. -->
-    <string name="app_name">Gramophone</string>
+    <string name="app_name">OneMusic</string>
     <!-- Menu item in home screen -->
     <string name="home_menu_search">Search</string>
     <!-- Menu item in home screen -->
@@ -192,7 +192,7 @@
     <!-- In appearance settings, change between album based color and system wide color. Title -->
     <string name="settings_content_based_color">Content based colors</string>
     <!-- In about screen, explain where the app APK is from (Google Play, GitHub, etc) -->
-    <string name="settings_package_type">Package type</string>
+    <string name="settings_package_type">说明</string>
     <!-- Shown if user clicks on lyrics icon but the song doesn't contain any lyrics in metadata -->
     <string name="no_lyric_found">No lyric found</string>
     <!-- Shown next to song's CD number in detail UI -->
@@ -718,7 +718,7 @@
     <!-- Showing the song's bit rate in detail UI if it can't be determined -->
     <string name="bitrate_unknown">Unknown bitrate</string>
     <!-- Explainer in dialog when user clicks "Package type" field in about screen -->
-    <string name="package_type_explainer">Gramophone APKs can be created by anyone, because Gramophone is open source. To help remembering where an APK came from, Gramophone provides the package type.\n\nThe most common type is Release, which is obtained from F-Droid, Google Play, GitHub or IzzyOnDroid.\nThe CI package type refers to automated builds made for every commit on GitHub. These builds may be unstable.\nFor other package types, the name should give a reasonable hint to where the APK is from.</string>
+    <string name="package_type_explainer">OneMusic 是基于 Gramophone 二次修改的本地音乐播放器，此版本最初由 ZionyasVan 负责。此变更项目仓库：https://github.com/Zionyas-Van/OneMusic\n原项目仓库https://github.com/FoedusProgramme/Gramophone\n\nGramophone 的安装包可以被任何人创建，因为 Gramophone 是开源的。为了帮助记忆每个安装包来自哪里，Gramophone 提供了软件包类型。\n最常见的版本是 Release，由 F-Droid、Google Play、GitHub 或 IzzyOnDroid 分发。\nCI（持续集成）包类型指的是 GitHub 上每次提交时进行的自动构建。这些构建可能不稳定。\n对于其他软件包类型，这个名字会合理地提示软件包的来源。</string>
     <!-- Row in about screen which will show open source licenses of Gramophone and other libraries when clicked -->
     <string name="settings_open_source_licenses">Open source licenses</string>
     <!-- Title of crash report screen -->

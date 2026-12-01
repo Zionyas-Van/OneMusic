@@ -9,7 +9,7 @@ Android のスタンダードを厳密に準拠した media3 と マテリアル
 
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
      alt="Get it on F-Droid"
-     height="80">](https://f-droid.org/packages/org.akanework.gramophone/)
+     height="80">](https://f-droid.org/packages/org.onemusic.zionyasvan/)
 
 ## 機能
 - 最新の Material 3 デザイン
@@ -29,7 +29,7 @@ Android のスタンダードを厳密に準拠した media3 と マテリアル
 
 
 ## インストール
-アプリの最新な安定バージョンは、[GitHub のリリース](https://github.com/FoedusProgramme/Gramophone/releases/latest)または [F-Droid](https://f-droid.org/packages/org.akanework.gramophone/) からダウンロードできます。
+アプリの最新な安定バージョンは、[GitHub のリリース](https://github.com/FoedusProgramme/Gramophone/releases/latest)または [F-Droid](https://f-droid.org/packages/org.onemusic.zionyasvan/) からダウンロードできます。
 
 Beta バージョンとプレビューは [Telegram チャンネル](https://t.me/FoedusProgramme)または[チャット](https://t.me/FoedusDiscussion)から入手できます。
 

@@ -35,7 +35,7 @@ android {
         throw IllegalArgumentException("releaseType must not contain \"")
     }
 
-    namespace = "org.akanework.gramophone"
+    namespace = "org.onemusic.zionyasvan"
     compileSdk = 37
 
     signingConfigs {
@@ -101,7 +101,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = appIdOverride ?: "org.akanework.gramophone"
+        applicationId = appIdOverride ?: "org.onemusic.zionyasvan"
         minSdk = 23
         targetSdk = 37
         versionCode = 24
