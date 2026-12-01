@@ -16,7 +16,7 @@
  *     along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package org.akanework.gramophone.ui.components;
+package org.onemusic.zionyasvan.ui.components;
 
 import android.content.Context;
 import android.graphics.Canvas;

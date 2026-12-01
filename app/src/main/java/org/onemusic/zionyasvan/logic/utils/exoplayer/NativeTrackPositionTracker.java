@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.akanework.gramophone.logic.utils.exoplayer;
+package org.onemusic.zionyasvan.logic.utils.exoplayer;
 
 import static android.media.AudioTrack.PLAYSTATE_PLAYING;
 import static android.media.AudioTrack.PLAYSTATE_STOPPED;

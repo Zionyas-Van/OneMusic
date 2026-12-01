@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.akanework.gramophone.logic.utils.exoplayer;
+package org.onemusic.zionyasvan.logic.utils.exoplayer;
 
 import static android.os.Build.VERSION.SDK_INT;
 import static androidx.media3.exoplayer.audio.AudioCapabilities.DEFAULT_AUDIO_CAPABILITIES;
@@ -59,7 +59,7 @@ import com.google.common.base.Suppliers;
 import com.google.errorprone.annotations.CanIgnoreReturnValue;
 import java.util.Objects;
 
-import org.akanework.gramophone.logic.utils.AudioFormatDetector;
+import org.onemusic.zionyasvan.logic.utils.AudioFormatDetector;
 import org.checkerframework.checker.nullness.qual.EnsuresNonNull;
 import org.checkerframework.checker.nullness.qual.MonotonicNonNull;
 import org.checkerframework.checker.nullness.qual.RequiresNonNull;

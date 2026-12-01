@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package org.akanework.gramophone.ui.components;
+package org.onemusic.zionyasvan.ui.components;
 
 import android.content.Context;
 import android.content.Intent;

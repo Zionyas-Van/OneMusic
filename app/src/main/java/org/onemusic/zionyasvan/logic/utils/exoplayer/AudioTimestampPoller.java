@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package org.akanework.gramophone.logic.utils.exoplayer;
+package org.onemusic.zionyasvan.logic.utils.exoplayer;
 
 import static androidx.media3.common.util.Util.sampleCountToDurationUs;
 import static java.lang.annotation.ElementType.TYPE_USE;
